@@ -1,0 +1,3 @@
+/root/goutham-maven/maven-project-utils/src/test/java/org/apache/maven/shared/project/runtime/MavenUtilsTest.java
+/root/goutham-maven/maven-project-utils/src/test/java/org/apache/maven/shared/project/utils/ProjectUtilsTest.java
+/root/goutham-maven/maven-project-utils/src/test/java/org/apache/maven/shared/project/utils/ScmUtilsTest.java
